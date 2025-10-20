@@ -1,0 +1,39 @@
+html {
+	background: #B9DEFF;
+}
+* {
+	box-sizing: border-box;
+}
+
+.title {
+	color:#DEFFB9;
+	background-color:#DAB9FFcc;
+	text-align: center;
+	border: 5px solid #DAB9FF;
+	padding: 100px 0px;
+	margin-bottom: 250px;
+	margin-left: 100px;
+	margin-right: 100px;
+	border-radius: 50% 20%;
+	font-family: 'Brush Script MT', cursive, sans-serif;
+	font-size: 40px;
+}
+
+.recipes {
+	text-align: center;
+	font-size: 24px;
+	margin: 0px auto;
+}
+
+.recipes a {
+	list-style-type: none;
+	padding: 100px 10px;
+	margin: 10px 0px;
+	background-color: rgb(255, 218, 185, 0.7);
+	border: 2px solid rgb(255, 218, 185);
+	border-radius: 30px;
+}
+
+.recipes a:hover {
+	background-color: rgb(255, 218, 185);
+}
