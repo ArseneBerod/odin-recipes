@@ -1,0 +1,60 @@
+html {
+	background-color: #B9DEFF;
+}
+
+* {
+	font-family: 'Brush Script MT', cursive, sans-serif;
+}
+
+.title {
+	color: #DEFFB9;
+	background-color: #DAB9FFcc;
+	text-align: center;
+	border: 5px solid #DAB9FF;
+	padding: 100px 0px;
+	margin-left: 100px;
+	margin-right: 100px;
+	border-radius: 50% 20%;
+	font-size: 40px;
+}
+
+.info,
+h2,
+.ingredients,
+.steps {
+	border: 2px solid rgb(255, 218, 185);
+	border-radius: 20px;
+	background-color: rgb(255, 218, 185, 0.7);
+}
+
+.info {
+	text-align: center;
+}
+
+span {
+	margin-left: 50px;
+}
+
+h2 {
+	margin-bottom: 0px;
+	padding: 10px;
+	border-bottom-left-radius: 0px;
+	border-bottom-right-radius: 0px;
+}
+
+.ingredients,
+.steps {
+	margin-top: 0px;
+	border-top: none;
+	border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+img {
+	display: block;
+	width: 50%;
+	margin-left: auto;
+	margin-right: auto;
+}
